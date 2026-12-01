@@ -5,7 +5,7 @@ public class jimalogan{
         try (Scanner scanner=new Scanner (System.in)){
             
             //---PROGRAM 1---//
-            System.out.println("--- PERCABANGAN IF---");
+            System.out.println("---PERCABANGAN IF---");
             System.out.println("Masukkan angka yang kamu suka!");
             int angka = scanner.nextInt();
             System.out.println("Apakah angka yang masukkan lebih dari 5?");

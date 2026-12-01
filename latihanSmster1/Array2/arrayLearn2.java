@@ -1,9 +1,3 @@
-/*
-    Program Data Mahasiswa
-        Nama: Md. S. Dimas B.
-        NIM: 2615354003
-
-*/
 package latihanSmster1.Array2;
 import java.util.Scanner;
 public class arrayLearn2{
