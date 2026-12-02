@@ -80,4 +80,3 @@ public class praktek2v {
         }while(i < noUrut);
     }
 }
-
